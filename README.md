@@ -165,10 +165,6 @@ ruff check .
 - Evaluate robustness under controlled noise, reverberation, and calibration-shift sweeps.
 - Integrate experiment tracking after the core training workflow is stable.
 
-## CV Bullet
-
-Developed a hydroacoustic transfer learning pipeline for maritime situational awareness, using log-mel time-frequency representations, CNN backbones, domain adaptation with CORAL alignment, and convolutional autoencoders to improve cross-domain robustness across DeepShip underwater acoustic recordings.
-
 ## Short Project Description
 
 This project explores transfer learning and domain adaptation for underwater hydroacoustic sensor data. It compares source-only CNN training, target fine-tuning, CORAL-based domain adaptation, and convolutional autoencoder representations on time-frequency spectrograms derived from the DeepShip underwater acoustic dataset. The project emphasizes preprocessing, feature extraction, shared backbones, simulated source-target domain shifts, domain-shift metrics, and visual explanations such as confusion matrices and embedding plots.
