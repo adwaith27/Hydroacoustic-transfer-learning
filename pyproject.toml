@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hydroacoustic-transfer-learning-dlr"
+version = "0.1.0"
+description = "DeepShip-based hydroacoustic transfer learning for underwater vessel classification."
+requires-python = ">=3.10,<3.12"
+readme = "README.md"
+dependencies = [
+  "torch",
+  "torchaudio",
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "matplotlib",
+  "tqdm",
+  "pyyaml",
+  "librosa",
+  "streamlit",
+  "pytest",
+  "ruff",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["config", "utils"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

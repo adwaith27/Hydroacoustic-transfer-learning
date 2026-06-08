@@ -1,0 +1,52 @@
+seed: 42
+device: auto
+
+paths:
+  raw_deepship: data/raw/deepship
+  raw_deepship_fallback: data/raw/DeepShip
+  processed_dir: data/processed
+  feature_dir: data/processed/features
+  index_csv: data/processed/index.csv
+  reports_dir: reports
+  figures_dir: reports/figures
+  metrics_dir: reports/metrics
+  models_dir: outputs/models
+
+audio:
+  sample_rate: 16000
+  window_seconds: 5.0
+  n_fft: 1024
+  hop_length: 256
+  n_mels: 128
+  f_min: 20
+  f_max: 8000
+  min_duration_seconds: 1.0
+  max_windows_per_recording: 24
+  normalize_audio: true
+  normalize_spectrogram: true
+
+labels:
+  mapping:
+    Cargo: cargo
+    Passengership: passenger
+    PassengerShip: passenger
+    Passenger: passenger
+    Tanker: tanker
+    Tug: tug
+
+splits:
+  train_fraction: 0.70
+  val_fraction: 0.15
+  test_fraction: 0.15
+  source_fraction: 0.50
+  target_fractions: [0.01, 0.05, 0.10, 0.20]
+
+training:
+  batch_size: 16
+  num_workers: 0
+  epochs: 3
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  dropout: 0.2
+  embedding_dim: 128
+  coral_weight: 0.1
